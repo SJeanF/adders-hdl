@@ -1,0 +1,6 @@
+A = sw0;
+B = sw1;
+Cin = sw2;
+
+S = led0;
+Cout = led1;
