@@ -1,0 +1,20 @@
+
+
+N3 = sw9;
+N2 = sw8;
+N1 = sw7;
+N0 = sw6;
+
+M3 = sw4;
+M2 = sw3;
+M1 = sw2;
+M0 = sw1;
+
+Cin0 = sw0;
+
+
+Cout = led4;
+S3 = led3;
+S2 = led2;
+S1 = led1;
+S0 = led0;
